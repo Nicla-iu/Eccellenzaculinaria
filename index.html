@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Progetto finale</title>
+    <link rel="stylesheet" href="https://use.typekit.net/djl8ngs.css"> 
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Titolo e descrizione per i motori di ricerca -->
+<title>Eccellenza Culinaria Italiana - Storia & Statistica</title>
+<meta name="description" content="Analisi della diffusione globale dei sapori italiani. Un viaggio statistico e geoculturale tra rigida tradizione territoriale e dinamiche di esportazione.">
+
+<!-- Anteprima per Social e WhatsApp (Open Graph) -->
+<meta property="og:title" content="Eccellenza Culinaria Italiana - Storia & Statistica">
+<meta property="og:description" content="Analisi della diffusione globale dei sapori italiani. Un viaggio statistico e geoculturale.">
+<meta property="og:type" content="website">
+<!-- QUI L'IMMAGINE PER WHATSAPP/FACEBOOK -->
+<meta property="og:image" content="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=80">
+
+<!-- Anteprima per Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Eccellenza Culinaria Italiana - Storia & Statistica">
+<meta name="twitter:description" content="Un viaggio statistico e geoculturale tra rigida tradizione territoriale.">
+<!-- QUI L'IMMAGINE PER TWITTER -->
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=80"><link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="top-nav">
+  <span>ECCELLENZA CULINARIA ITALIANA</span>
+  <span class="separator">|</span>
+  <span>STORIA & STATISTICA</span>
+  
+</div>
+
+<header class="hero">
+  <div class="container">
+    <div class="hero-text">
+      <h1 class="main-title">ECCELLENZA<br>CULINARIA</h1>
+      <p class="signature">DI NICLA MANNI</p>
+      <div class="divider"></div>
+      <p class="abstract">
+        Analisi della diffusione globale dei sapori italiani. Un viaggio statistico e geoculturale tra rigorosa tradizione territoriale e dinamiche di esportazione internazionale.
+      </p>
+      
+      <div class="stats-row">
+        <div class="stat-item">
+          <span class="number">56.450</span>
+          <span class="label">PUNTI RISTORO CERTIFICATI</span>
+        </div>
+        <div class="stat-item">
+          <span class="number">9.300</span>
+          <span class="label">MAESTRI ED ENOGASTRONOMI</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-section">
+      <svg id="italy-map" viewBox="0 0 600 600"></svg>
+    </div>
+    
+  </div>
+  <div class="map-legend">
+  <span class="legend-item"><span class="legend-color high"></span> Alta presenza</span>
+  <span class="legend-item"><span class="legend-color low"></span> Bassa presenza</span>
+  <span class="legend-item"><span class="legend-color nodata"></span> Dato non pervenuto</span>
+</div>
+</header>
+
+
+<main class="dashboard-single">
+  
+  <section class="timeline-fullpage-section">
+    <div class="timeline-narrative-wrapper">
+      <div class="timeline-header">
+        <span class="timeline-sub">CRONOLOGIA DELLO SVILUPPO</span>
+        <h2>LA GLOBALIZZAZIONE DELLA CUCINA ITALIANA (1880-2026)</h2>
+        <p>
+          Dalle valigie di cartone delle prime ondate migratorie ottocentesche fino all'affermazione dell'alta cucina nei cinque continenti. 
+          Seleziona un nodo temporale sul grafico per visualizzare le dinamiche storiche, sociali ed economiche che hanno guidato l'espansione del nostro brand nel mondo.
+        </p>
+      </div>
+
+      <div class="timeline-chart-container">
+        <div class="chart-box">
+          <svg id="chart-trend" viewBox="0 0 1000 380" preserveAspectRatio="xMidYMid meet"></svg>
+        </div>
+      </div>
+
+      <div class="dynamic-story-box" id="dynamic-narrative-target">
+        <span class="placeholder-text">Sposta il mouse o clicca su uno dei nodi storici del grafico soprastante per sbloccare i dati sull'evoluzione economica e culturale...</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="dashboard-grid-global">
+    
+    <div class="chart-card wide-card">
+      <h3>LE ECCELLENZE REGIONALI PIÙ APPREZZATE (% di Export e Presenza Globale)</h3>
+      <p class="chart-subtitle">
+        Analisi statistica delle preparazioni territoriali autentiche che registrano il maggior volume di esportazione, tracciabilità DOP/IGP e penetrazione commerciale nei mercati esteri.
+      </p>
+      <div class="chart-box">
+        <svg id="chart-glocal" viewBox="0 0 500 380" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+    </div>
+
+    <div class="chart-card wide-card">
+      <h3>PILASTRI DELL'INFLUENZA GLOBALE - STRATI DI PENETRAZIONE</h3>
+      <p class="chart-subtitle">
+        Visualizzazione radiale e stratificata dell'impatto dei quattro macro-comparti agroalimentari della penisola (Grano Duro, Olio EVO, Formaggi Storici, Derivati del Pomodoro) durante l'anno fiscale.
+      </p>
+      <div class="chart-box">
+        <svg id="chart-radial-layers" viewBox="0 0 500 550" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="laboratorio-pasta-evolution">
+    <div class="lab-intro">
+      <span class="sketch-tag">LABORATORIO EVOLUTIVO</span>
+      <h2>L'EVOLUZIONE DELLO SPAGHETTO: UN VIAGGIO NEL TEMPO</h2>
+      <p class="lab-subtitle">Passa il mouse o clicca sulle quattro grandi epoche per osservare i dettagli e scoprire come un filo di pasta araba è diventato icona mondiale.</p>
+    </div>
+
+    <div class="lab-interactive-wrapper">
+      
+     <!-- Sezione 1: L'Itriyya della Sicilia Araba -->
+<div class="evolution-step" id="step-itriyya">
+  <div class="image-container-modern">
+    <img 
+      src="https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=800&q=80" 
+      alt="Antica pasta artigianale filiforme in essiccazione al sole" 
+      class="responsive-culinary-img"
+    />
+  </div>
+  
+  <div class="step-narrative">
+    <h3>1. L'ITRIYYA DELLA SICILIA ARABA</h3>
+    <p>
+      Nel XII secolo, il geografo Al-Idrisi documenta a Trabia (Palermo) la produzione su larga scala della <em>itriyya</em>: strisce sottili di pasta filiforme fatte con grano duro locale ed essiccate al sole per consentire i lunghi viaggi oceanici.
+    </p>
+  </div>
+</div>
+      <!-- Sezione 2: Cibo di Strada a Mani Nude -->
+<div class="evolution-step" id="step-streetfood">
+  <div class="image-container-modern">
+    <img 
+      src="https://pastificiodeicampi.it/wp-content/uploads/2024/01/i-mangiamaccheroni.webp" 
+      alt="Antica stampa dei mangiamaccheroni a Napoli che mangiano la pasta con le mani" 
+      class="responsive-culinary-img"
+    />
+  </div>
+  
+  <div class="step-narrative">
+    <h3>2. CIBO DI STRADA A MANI NUDE (FINO AL '700)</h3>
+    <p>
+      Fino a tutto il Settecento, i maccheroni a Napoli si consumavano prevalentemente in strada. Venduti dai <em>lasagnari</em> ambulanti, venivano conditi solo con formaggio grattugiato e strutto, e mangiati rigorosamente con le dita, sollevandoli sopra la bocca in un gesto diventato iconico.
+    </p>
+  </div>
+</div>
+
+      <!-- Sezione 3: L'Incontro Storico col Pomodoro -->
+<div class="evolution-step" id="step-pomodoro">
+  <div class="image-container-modern">
+    <img 
+      src="https://www.giallozafferano.it/images/ricette/235/23586/foto_hd/hd450x300.jpg" 
+      class="responsive-culinary-img"
+    />
+  </div>
+  
+  <div class="step-narrative">
+    <h3>3. L'INCONTRO STORICO COL POMODORO ('800)</h3>
+    <p>
+      Nell'Ottocento avviene il matrimonio perfetto della gastronomia italiana. Con la pubblicazione della ricetta dei <em>"Maccheroni col della Pomodoro"</em> da parte di Ippolito Cavalcanti nel 1837, la salsa rossa abbandona il ruolo di semplice contorno e si unisce stabilmente alla pasta, trasformando un cibo di strada in un trionfo nazionale.
+    </p>
+  </div>
+</div>
+     <!-- Sezione 4: Il Quarto Rebbio e il Trionfo Mondiale -->
+<div class="evolution-step" id="step-rebbio">
+  <div class="image-container-modern">
+    <img src="https://media-assets.lacucinaitaliana.it/photos/61fafe52207106e34c3d048f/1:1/w_800,h_800,c_limit/spaghetti-forchetta-e-cucchiaio.jpg" 
+      alt="Primo piano macro di una forchetta di metallo che arrotola un nido di spaghetti al pomodoro" 
+      class="responsive-culinary-img"
+    />
+  </div>
+  
+  <div class="step-narrative">
+    <h3>4. IL QUARTO REBBIO E IL TRIONFO MONDIALE (1819)</h3>
+    <p>
+      L'introduzione del sugo di pomodoro rende la pasta scivolosa e macchiante. Per consentire al Re Ferdinando II di Borbone di gustarla a corte senza usare le dita, il ciambellano Gennaro Spadaccini progetta la forchetta moderna aggiungendo un **quarto rebbio** e dimezzandone la lunghezza. È lo strumento perfetto che permette lo sbarco filologico della pasta nelle tavole dell'alta società internazionale.
+    </p>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <section class="scroll-stack-container">
+    <div class="sticky-box">
+      <div class="text-side">
+        <h2>L'ARTE NEL PIATTO</h2>
+        <p class="chart-subtitle">Scorri verticalmente la pagina per osservare la stratificazione visiva e la purezza estetica dei grandi prodotti d'Italia.</p>
+      </div>
+      <div class="image-side">
+        <img src="https://images.pexels.com/photos/5949900/pexels-photo-5949900.jpeg?auto=format,compress&w=800" alt="Vera Lasagna artigianale al pomodoro" class="stack-img active">
+        <img src="https://images.pexels.com/photos/1146760/pexels-photo-1146760.jpeg?auto=format,compress&w=800" alt="Vera Pizza Napoletana cotta nel forno a legna" class="stack-img">
+        <img src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=format,compress&w=800" alt="Pasta fresca fatta in casa" class="stack-img">
+        <img src="https://images.pexels.com/photos/128402/pexels-photo-128402.jpeg?auto=format,compress&w=800" alt="Parmigiano Reggiano e Aceto Balsamico Tradizionale" class="stack-img">
+      </div>
+    </div>
+  </section>
+
+  <section class="interactive-morph-container">
+    <div class="morph-layout-wrapper">
+      
+      <div class="morph-canvas-left">
+        <div id="canvas-trasformazione">
+          <svg id="morph-vector-sketch" viewBox="0 0 500 500" preserveAspectRatio="xMidYMid meet">
+            
+            <g class="steam-group-morph">
+              <path class="steam-morph s1" d="M220,110 Q210,70 230,30" />
+              <path class="steam-morph s2" d="M250,100 Q260,60 240,20" />
+              <path class="steam-morph s3" d="M280,110 Q270,75 290,35" />
+            </g>
+
+            <g id="layer-pizza" class="morph-layer active-layer">
+              <ellipse cx="250" cy="340" rx="190" ry="50" class="base-plate" />
+              <ellipse cx="250" cy="330" rx="160" ry="40" class="pizza-crust" />
+              <ellipse cx="250" cy="330" rx="140" ry="32" class="pizza-inner" />
+              <line x1="250" y1="298" x2="250" y2="362" class="pizza-line" />
+              <line x1="115" y1="330" x2="385" y2="330" class="pizza-line" />
+              <circle cx="200" cy="325" r="12" class="pizza-topping" />
+              <circle cx="300" cy="320" r="14" class="pizza-topping" />
+              <circle cx="250" cy="345" r="10" class="pizza-topping" />
+            </g>
+
+            <g id="layer-pasta" class="morph-layer">
+              <ellipse cx="250" cy="340" rx="180" ry="45" class="base-plate" />
+              <path d="M160,320 Q250,230 340,320" class="pasta-strand" />
+              <path d="M170,310 Q250,190 330,310" class="pasta-strand" />
+              <path d="M190,330 Q250,220 310,330" class="pasta-strand" />
+              <path d="M150,330 Q240,250 320,340" class="pasta-strand" />
+              <path d="M180,300 Q260,170 320,300" class="pasta-strand" />
+              <circle cx="235" cy="220" r="16" class="pasta-tomato" />
+              <circle cx="265" cy="215" r="14" class="pasta-tomato" />
+            </g>
+
+            <g id="layer-pollo" class="morph-layer">
+              <path d="M100,340 L400,340 L370,370 L130,370 Z" class="base-plate" />
+              <path d="M160,310 Q150,220 250,210 Q350,220 340,310 Q320,350 250,350 Q180,350 160,310 Z" class="chicken-body" />
+              <path d="M140,320 Q110,290 150,270 Q180,270 170,310" class="chicken-leg" />
+              <path d="M360,320 Q390,290 350,270 Q320,270 330,310" class="chicken-leg" />
+              <path d="M190,270 Q210,300 210,320" class="chicken-detail" />
+              <path d="M310,270 Q290,300 290,320" class="chicken-detail" />
+            </g>
+          </svg>
+        </div>
+      </div>
+      
+      <div class="morph-text-right">
+        <span class="morph-tag">LA CUCINA IN VETTORIALE</span>
+        <h2 id="morph-title">1. PIZZA MARGHERITA STG</h2>
+        <p id="morph-desc">
+         La struttura iniziale celebra l'autentica Pizza Napoletana: cornicione alveolato e rigonfio, contorni irregolari stesi a schiaffo, e la fluidità del pomodoro San Marzano DOP fuso col fior di latte.
+        </p>
+        
+       
+          <div id="interaction-progress-bar"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+<!-- SEZIONE CRITICA: IL PARADOSSO DELL'AUTENTICITÀ & ITALIAN SOUNDING -->
+<section class="critical-focus-section">
+  
+  <div class="focus-header">
+    <span class="focus-tag">Focus Critico</span>
+    <h2>Il Paradosso della Diffusione: Autenticità vs Falsificazione</h2>
+    <p class="focus-subtitle">Più la cultura culinaria italiana si espande globalmente, più la sua materia filologica subisce scomposizioni e deformazioni commerciali incontrollate.</p>
+  </div>
+
+  <!-- Griglia delle Statistiche d'Impatto -->
+  <div class="stat-impact-grid">
+    <div class="stat-card">
+      <div class="stat-number">€140 Mld</div>
+      <p class="stat-desc">Fatturato annuo globale del fenomeno <strong>Italian Sounding</strong>. Risorse sottratte all'economia reale del Made in Italy.</p>
+    </div>
+    <div class="stat-card alert-card">
+      <div class="stat-number">2 su 3</div>
+      <p class="stat-desc">I prodotti agroalimentari venduti all'estero come "italiani" che in realtà <strong>non hanno alcun legame</strong> con la nostra filiera produttiva.</p>
+    </div>
+    <div class="stat-card">
+      <div class="stat-number">+300%</div>
+      <p class="stat-desc">L'eccedenza commerciale del falso <em>Parmesan</em> e <em>Reggianito</em> sui mercati transoceanici rispetto all'export del vero Parmigiano Reggiano DOP.</p>
+    </div>
+  </div>
+
+  <!-- Focus sui Piatti Deformati -->
+  <div class="deformed-dishes-box">
+    <h3>L'Alterazione delle Ricette Italiane</h3>
+    <p class="box-intro">Nello scenario internazionale, i piatti pilastro della nostra tradizione subiscono vere e proprie metamorfosi culinarie artificiali:</p>
+</div>
+    
+   <div class="evolution-step">
+   <div class="image-container-modern">
+    <img 
+      src="https://www.french-corner-shop.com/1950-large_default/panzani-spaghetti-alla-bolognese-piatto-cotto-confezione-da-400g.jpg"
+      alt="Porzione abbondante di spaghetti conditi con abbondante ragù pseudo-bolognese all'estero" 
+      class="responsive-culinary-img"
+    />
+  </div>
+      <div class="step-narrative">
+        <h3>Spaghetti Bolognese (Presenza: 90% nei menu pseudo-italiani)</h3>
+        <p>Un falso storico globale. Il ragù tradizionale esige la porosità della tagliatella all'uovo; all'estero viene adoperato lo spaghetto essiccato, spesso affogato nel ketchup.</p>
+ </div>
+</div>
+      <div class="evolution-step">
+   <div class="image-container-modern">
+    <img 
+      src="https://www.authentico-ita.org/wp-content/uploads/2018/05/salsa-alfredo-340gr-400x400.jpg"
+      alt="Fettuccine Alfredo" 
+      class="responsive-culinary-img"
+    />
+  </div>
+ <div class="step-narrative">
+
+        <h3>Fettuccine Alfredo (Il piatto "italiano" più venduto in USA)</h3>
+        <p>Praticamente inesistente in Italia, oltreoceano viene codificato come caposaldo identitario, alterato con panna industriale, pollo grigliato e aglio in polvere.</p>
+  </div>
+</div>
+  <div class="evolution-step">
+   <div class="image-container-modern">
+    <img 
+      src="https://www.foodandwineitalia.com/wp-content/uploads/elementor/thumbs/pizza-ananas-shutterstock-pkuuz32rlvimvtt3l7lrad591d03en9nu2ppqlzqyg.png"
+      alt="Pizza con ananas" 
+      class="responsive-culinary-img"
+    />
+  </div>
+  <div class="step-narrative">
+        <h3>Pizza con Ananas / Hawaiian Pizza (Consumata dal 45% del mondo)</h3>
+        <p>La scomposizione geometrica estrema della Pizza Margherita STG studiata in precedenza, che introduce derive bio-chimiche estranee alla filologia mediterranea.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Le Linee di Difesa e Contrasto -->
+  <div class="defense-strategies">
+    <h3>Scudi Culturali e Tecnologici di Contrasto</h3>
+    <div class="strategy-grid">
+      
+      <div class="strategy-card">
+        <div class="strategy-icon">🏛️</div>
+        <h4>Candidatura UNESCO (2026)</h4>
+        <p>L'elevazione della Cucina Italiana a Patrimonio Immateriale dell'Umanità non è un semplice fregio, bensì uno strumento giuridico internazionale per blindare la ritualità e la tutela della tradizione.</p>
+      </div>
+
+      <div class="strategy-card">
+        <div class="strategy-icon">⛓️</div>
+        <h4>Tracciabilità in Blockchain</h4>
+        <p>L'applicazione di passaporti digitali e QR Code sulle materie prime pure (grano, olio, pomodoro). Una catena crittografica che permette al consumatore globale di verificare l'autenticità del campo agricolo d'origine.</p>
+      </div>
+
+      <div class="strategy-card">
+        <div class="strategy-icon">📜</div>
+        <h4>Certificazione Ristoranti</h4>
+        <p>Istituzione di rigidi protocolli governativi (es. Marchio <em>Ospitalità Italiana</em>) per costringere i locali all'estero a impiegare almeno il 70% di ingredienti DOP/IGP e personale di cucina qualificato.</p>
+      </div>
+
+    </div>
+  </div>
+
+
+</main>
+
+<div id="chef-avatar">
+  <svg viewBox="0 0 120 160">
+   <div class="chef-avatar-container">
+  <svg class="chef-hat-svg" viewBox="-2.5 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M18.5 11.5C19.3 11.5 20 10.8 20 10C20 7.2 17.8 5 15 5C14.8 5 14.6 5 14.4 5.1C13.7 3.3 12 2 10 2C7.2 2 5 4.2 5 7C5 7.3 5.03 7.7 5.1 8C3.4 8.5 2 10.1 2 12C2 14.2 3.8 16 6 16H18C19.7 16 21 14.7 21 13C21 12.2 20 11.5 18.5 11.5Z" fill="#c5a059"/>
+    <path d="M5 18H19V21H5V18Z" fill="#c5a059"/>
+  </svg>
+</div>
+</svg>
+</div>
+  <section class="final-considerations-section">
+  <div class="considerations-container">
+    <h2>CONSIDERAZIONI FINALI</h2>
+    <div class="divider-oro"></div>
+    <p class="final-text">
+     Questo viaggio interattivo ci mostra come la vera cucina italiana sia un patrimonio unico, fatto di storia, territorio e tradizioni secolari. Attraverso i grafici e la linea del tempo abbiamo voluto mettere a confronto due realtà molto diverse: da un lato l'autenticità delle nostre radici storiche, e dall'altro i falsi miti culinari che purtroppo si diffondono all'estero, come i famosi <em>"Spaghetti alla Bolognese"</em>.
+    </p>
+    <p class="final-text">
+      Il digitale e il web design diventano così uno strumento fondamentale non solo per mostrare dei dati, ma per proteggere la nostra cultura. Animare la storia e renderla interattiva permette di catturare l'attenzione del pubblico e di insegnare a riconoscere, impiattamento dopo impiattamento, il vero valore del Made in Italy nel mondo.
+    </p>
+    </p>
+  </div>
+</section>
+<footer class="dashboard-footer">
+  <div class="footer-content">
+    <p class="footer-main">Progetto di <strong>Nicla Manni</strong></p>
+    <p class="footer-sub">Prof. Antonio Belluscio</p>
+    <div class="footer-meta">
+      <span class="meta-item">Accademia di Belle Arti di Frosinone (ABAFR)</span>
+      <span class="meta-divider">•</span>
+      <span class="meta-item">Anno Accademico 2025-2026</span>
+    </div>
+  </div>
+  
+  <div class="footer-sources">
+      <h5>FONTI STORICHE E DATI STATISTICI</h5>
+      <ul class="sources-list">
+        <li>
+          <strong>Dati Export & Trend Agroalimentare:</strong> 
+          Report ISTAT (Coeweb) 2025/2026 ed elaborazioni Federalimentare sul valore dell'export agroalimentare italiano nel mondo.
+        </li>
+        <li>
+          <strong>Candidatura UNESCO:</strong> 
+          Dossier ufficiale del Ministero della Cultura (MiC) e del Ministero dell'Agricoltura della Sovranità Alimentare e delle Foreste (MASAF) per la "Cucina Italiana tra Sostenibilità e Biocultura".
+        </li>
+        <li>
+          <strong>Ricerche sulla Dieta Mediterranea:</strong> 
+          The Seven Countries Study di Ancel Keys (Cilento, 1950) e pubblicazioni del Centro di Ricerca Alimenti e Nutrizione (CREA).
+        </li>
+        <li>
+          <strong>Cronologia e Antropologia della Pasta:</strong> 
+          <em>"Kitāb Rujār"</em> (Il Libro di Ruggero) del geografo Al-Idrisi (1154), <em>"Cucina Teorico-Pratica"</em> di Ippolito Cavalcanti (Napoli, 1837) e archivi storici dell'Unione Italiana Food.
+        </li>
+        <li>
+          <strong>Indice Contraffazioni & Menu Pseudo-Italiani:</strong> 
+          Rapporti annuali "Agromafie" di Eurispes, Coldiretti e consorzi di tutela (Parmigiano Reggiano, Pomodoro San Marzano DOP, Pizza Napoletana STG) contro il fenomeno dell'<em>Italian Sounding</em>.
+        </li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div id="tooltip"></div>
+    <script src='https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>
