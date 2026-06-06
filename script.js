@@ -71,7 +71,7 @@ const drawMap = () => {
   });
 };
 
-// 2. TIMELINE HISTORICAL TREND
+// 2. TIMELINE HISTORICAL TREND (CORRETTA E RICALIBRATA)
 const drawTrend = () => {
   const svg = d3.select("#chart-trend");
   if (svg.empty()) return;
@@ -80,12 +80,14 @@ const drawTrend = () => {
   const w = parentNode.clientWidth;
   if (!w || w < 50) return;
   
-  const h = Math.min(750, window.innerHeight * 0.9);
+  // MODIFICA: Altezza fissa stabile per bloccare lo scivolamento verso il basso
+  const h = 500;
 
   svg.attr("width", w).attr("height", h);
   svg.selectAll("*").remove();
 
-  const margin = { top: 40, right: 40, bottom: 60, left: 90 };
+  // MODIFICA: Margini aumentati sopra e sotto per evitare tagli su scritte e anni
+  const margin = { top: 60, right: 40, bottom: 60, left: 90 };
   const iW = w - margin.left - margin.right;
   const iH = h - margin.top - margin.bottom;
 
@@ -161,17 +163,17 @@ const drawTrend = () => {
    .call(g => g.select(".domain").remove())
    .call(g => g.selectAll(".tick line").style("stroke", "rgba(255,255,255,0.05)"));
 
+  // MODIFICA: Alzato leggermente l'asse del testo del titolo (-30) per evitare collisioni con la griglia
   g.append("text")
    .attr("class", "axis-label")
    .attr("x", -margin.left + 15)
-   .attr("y", -15)
+   .attr("y", -30)
    .attr("text-anchor", "start")
-   .style("font-size", "32px")
+   .style("font-size", "22px")
    .text("Volume Export Annuo (Miliardi €)");
 };
 
 // 3. BAR CHART: ECCELLENZE REGIONALI TUTELATE
-// TRATTO DA drawGlocalChart: Sostituisci la parte iniziale della funzione con questa
 const drawGlocalChart = () => {
   const svg = d3.select("#chart-glocal");
   if (svg.empty()) return;
@@ -182,7 +184,6 @@ const drawGlocalChart = () => {
   svg.attr("width", w).attr("height", h);
   svg.selectAll("*").remove();
 
-  // MODIFICA CRUCIALI: Aumentato il margine destro (right: 90) per non tagliare le percentuali
   const margin = { top: 20, right: 90, bottom: 30, left: 200 };
   const iW = w - margin.left - margin.right;
   const iH = h - margin.top - margin.bottom;
@@ -196,16 +197,9 @@ const drawGlocalChart = () => {
     { name: "Fiorentina di Scottona", value: 72, origin: "Toscana" }
   ].sort((a, b) => b.value - a.value);
 
-const x = d3.scaleLinear()
-            .domain([0, 100])
-            .range([0, iW]);
+  const x = d3.scaleLinear().domain([0, 100]).range([0, iW]);
+  const y = d3.scaleBand().domain(data.map(d => d.name)).range([0, iH]).padding(0.3);
 
-const y = d3.scaleBand()
-            .domain(data.map(d => d.name))
-            .range([0, iH])
-            .padding(0.3);
-
-  // ... (tieni i blocchi .bg-bar e .fill-bar identici a prima) ...
   g.selectAll(".bg-bar").data(data).join("rect").attr("y", d => y(d.name)).attr("x", 0).attr("width", iW).attr("height", y.bandwidth()).attr("fill", "rgba(255,255,255,0.03)").attr("rx", 2);
 
   g.selectAll(".fill-bar").data(data).join("rect").attr("y", d => y(d.name)).attr("x", 0).attr("height", y.bandwidth()).attr("fill", "var(--oro)").attr("opacity", 0.85).attr("rx", 2).attr("width", 0)
@@ -213,30 +207,27 @@ const y = d3.scaleBand()
 
   g.selectAll(".bar-label").data(data).join("text").attr("class", "bar-label").attr("x", -15).attr("y", d => y(d.name) + y.bandwidth() / 2 + 4).attr("text-anchor", "end").text(d => d.name);
 
-  // FINE DELLA FUNZIONE: Controllo allineamento del testo delle percentuali
   g.selectAll(".bar-value")
    .data(data)
    .join("text")
    .attr("class", "bar-value")
-   .attr("x", d => x(d.value) + 12) // Sposta il testo leggermente più in là rispetto alla fine della barra
+   .attr("x", d => x(d.value) + 12) 
    .attr("y", d => y(d.name) + y.bandwidth() / 2 + 4)
-   .attr("text-anchor", "start") // Forza la scrittura verso destra, impedendo tagli
+   .attr("text-anchor", "start") 
    .text(d => `${d.value}%`)
    .style("opacity", 0)
    .transition().duration(500).delay(2000).style("opacity", 1);
 };
+
 // 4. RADIAL LAYERED PILLARS CHART
 const drawPillarsChart = () => {
   const svg = d3.select("#chart-radial-layers");
   if (svg.empty()) return;
   const parent = svg.node().parentNode;
   
-  // 1. Prendi la larghezza del padre
   const w = parent.clientWidth || 500;
-  // 2. Forza un'altezza fissa e quadrata (o quasi), coerente con i box della dashboard
   const h = 500; 
   
-  // 3. Assegna l'attributo viewBox per rendere l'SVG nativamente responsive
   svg.attr("width", "100%")
      .attr("height", h)
      .attr("viewBox", `0 0 ${w} ${h}`)
@@ -244,11 +235,9 @@ const drawPillarsChart = () => {
      
   svg.selectAll("*").remove();
 
-  // 4. Ricalcola i raggi basandoti sulla nuova altezza stabile (h = 500)
   const outerRadius = Math.min(w, h) * 0.42 - 20; 
   const innerRadius = 75; 
   
-  // Il centro deve essere matematicamente perfetto
   const g = svg.append("g").attr("transform", `translate(${w / 2}, ${h / 2})`);
 
   const months = ["Gen.", "Feb.", "Mar.", "Apr.", "Mag.", "Giu.", "Lug.", "Ago.", "Set.", "Ott.", "Nov.", "Dic."];
